@@ -1,7 +1,7 @@
 # photo
 
 ## Files here
-(none yet)
+saikat-photo.jpg — the advisor's photo
 
 ## To add
 - `saikat-photo.jpg` — the advisor's photo (Saikat_Photo.jpeg from your device)
