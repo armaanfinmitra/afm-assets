@@ -1,7 +1,13 @@
 # qr
 
-## To add
-- `qr-site.png` — a QR code pointing to https://armaanfinmitra.github.io/
+## Files here
+| File | Points to | Size |
+|---|---|---|
+| qr-site.png | https://armaanfinmitra.github.io/ | 1024 x 1024 |
 
-Make it at least 1024 x 1024 px with a quiet margin, and check it scans from a phone screen
-before you use it. Only on the closing card of a video, never over the headline.
+Navy #080F1F on white, 4-module quiet margin. Decode checked on 2026-12-31.
+
+## Rules
+- Only on the closing card of a video, never over the headline.
+- Do not crop the quiet margin.
+- Check it scans from a phone screen before you use it.
